@@ -347,7 +347,7 @@ that there was a set of generators for
 all having degree less than 10, and that there was
 a set of generators of the ideal of relators
 all having degree less than 10. See
-see section <Ref Sect="whathappens"/> for details.
+section <Ref Sect="whathappens"/> for details.
 
 <P/>While this isn't likely to occur, we point
 out that if there are 12 or more generators 
@@ -556,7 +556,7 @@ for which <M>\deg x+\deg y \leq n</M>.
 Thinking of 
 <Alt Only="LaTeX"><M>H^\ast\left(G,k\right)</M></Alt>
 <Alt Not="LaTeX"><M>H*(G,k)</M></Alt> 
-in terms of it's multiplication table, this means that
+in terms of its multiplication table, this means that
 the function computes the upper left-hand corner
 of the multiplication table.
 If <M>\deg x + \deg y > n</M>,
