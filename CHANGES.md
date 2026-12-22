@@ -20,13 +20,13 @@
   to package specifications in version 4.5 of GAP. In particular,
   they want the test files to cooperate with their automated
   package testing programs. Cosmetic changes
-  were also performed, including and the renaming some functions
+  were also performed, including the renaming of some functions
   and the removal of smarmy comments in the documentation.
 
 - print.pl now prints comments by default.
 
   The `PCGens` function now uses GAP's `SmallGeneratingSet`, rather
-  then construcing a minimal generating set directly.
+  than constructing a minimal generating set directly.
 
   Combined the contents of the files `order.gi`, `matrix.gi`,
   `regular.gi` and `betterbasis.gi` into a single file called `action.gi`
@@ -95,7 +95,7 @@
 - Added functions `Inclusion` and `BoundaryMap`.
 
 - Added file `doc/example.tex `which gives a better
-  explanation of the usage of `BoundaryMap` then the
+  explanation of the usage of `BoundaryMap` than the
   manual.
 
 - Wrote a slick perl script `packagecrime.pl` to 
